@@ -23,7 +23,7 @@ The weaknesses are that I was not in the infrastructure course before and I feel
 
 ## **Learning tasks**
 
-[LT01 PROJECT PLAN](PROJECT PLAN)
+[LT01 PROJECT PLAN](https://github.com/dlalev/ICS_CS4/wiki/PROJECT-PLAN)
 
 [LT02 SECURITY ASSESSMENT](SECURITY ASSESSMENT)
 
